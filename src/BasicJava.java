@@ -11,7 +11,7 @@ public class BasicJava {
 
     public static void main(String[] args) {
         cetakPesan();
-        int angka = 511;
+        int angka = 511213;
 
         System.out.print("Hello World");
     }
